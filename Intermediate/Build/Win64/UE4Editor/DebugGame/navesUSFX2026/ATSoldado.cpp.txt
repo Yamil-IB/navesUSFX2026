@@ -1,0 +1,7 @@
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\DebugGame\navesUSFX2026\Definitions.navesUSFX2026.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ATSoldado.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ATerrestre.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ClassAmigo.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ClassAmigo.generated.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATerrestre.generated.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATSoldado.generated.h

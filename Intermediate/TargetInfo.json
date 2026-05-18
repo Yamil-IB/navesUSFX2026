@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "navesUSFX2026",
+			"Path": "C:\\Users\\JHAMYL\\Documents\\Unreal Projects\\navesUSFX2026\\Source\\navesUSFX2026.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "navesUSFX2026Editor",
+			"Path": "C:\\Users\\JHAMYL\\Documents\\Unreal Projects\\navesUSFX2026\\Source\\navesUSFX2026Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

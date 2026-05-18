@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\navesUSFX2026.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{D458D7DC-B7B9-4302-8CF4-627F6961185E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\navesUSFX2026.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\navesUSFX2026Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{1E80E821-722F-42B9-B1F8-7F62923481A1}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\navesUSFX2026">
+      <UniqueIdentifier>{979EC340-60A0-41FA-87C1-B2612C519ADA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\navesUSFX2026\AAereo.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\AAereo.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\AAereoDron.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\AAereoDron.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ATerrestre.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ATerrestre.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ATSoldado.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ATSoldado.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ClassAmigo.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ClassAmigo.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ClassEnemigo.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ClassEnemigo.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ClassFacade.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ClassFacade.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\ClassMuro.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\ClassMuro.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\Eaereo.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\Eaereo.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\EaHelicoptero.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\EaHelicoptero.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\Eterrestre.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\Eterrestre.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\EtZombie.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\EtZombie.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\navesUSFX2026\navesUSFX2026.Build.cs">
+      <Filter>Source\navesUSFX2026</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\navesUSFX2026\navesUSFX2026.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\navesUSFX2026.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\navesUSFX2026GameMode.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\navesUSFX2026GameMode.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\navesUSFX2026Pawn.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\navesUSFX2026Pawn.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\navesUSFX2026\navesUSFX2026Projectile.cpp">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\navesUSFX2026\navesUSFX2026Projectile.h">
+      <Filter>Source\navesUSFX2026</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
