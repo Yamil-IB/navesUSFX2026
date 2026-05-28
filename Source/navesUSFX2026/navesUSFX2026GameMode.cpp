@@ -15,12 +15,7 @@ AnavesUSFX2026GameMode::AnavesUSFX2026GameMode()
 void AnavesUSFX2026GameMode::BeginPlay()
 {
 	Super::BeginPlay();
-	// Crear la fachada y llamar a sus métodos para crear los drones y soldados
-	//Facade = GetWorld()->SpawnActor<AClassFacade>();
-	//MiFacade->CrearDrones();
-	//MiFacade->CrearSoldados();
-
-
+	
 	// SpawnActor crea un actor dinámicamente en el mundo
 	MiFacade =GetWorld()->SpawnActor<AClassFacade>(AClassFacade::StaticClass(),FVector::ZeroVector,FRotator::ZeroRotator);
 

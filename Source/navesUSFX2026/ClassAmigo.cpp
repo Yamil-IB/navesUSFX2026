@@ -37,6 +37,7 @@ void AClassAmigo::Tick(float DeltaTime)
 	Super::Tick(DeltaTime);
 	Volar(DeltaTime);
 	Caminar(DeltaTime);
+	Disparar(DeltaTime);
 
 }
 
@@ -57,3 +58,6 @@ FVector AClassAmigo::GetWorldLimitesMax() const { return WorldLimitesMax; }
 void AClassAmigo::SetWorldLimitesMin(FVector NuevoLimiteMin) { WorldLimitesMin = NuevoLimiteMin; }
 void AClassAmigo::SetWorldLimitesMax(FVector NuevoLimiteMax) { WorldLimitesMax = NuevoLimiteMax; }
 */
+void AClassAmigo::Disparar(float DeltaTime)
+{
+}

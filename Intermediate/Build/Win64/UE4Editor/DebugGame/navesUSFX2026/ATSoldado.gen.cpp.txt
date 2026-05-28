@@ -6,4 +6,6 @@ C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ATe
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ClassAmigo.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ClassAmigo.generated.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATerrestre.generated.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\Subscriber.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\Subscriber.generated.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATSoldado.generated.h

@@ -4,6 +4,8 @@
 #include "ClassFacade.h"
 #include "AAereoDron.h"
 #include "ATSoldado.h"
+#include "PublisherEnemigos.h"
+#include "Kismet/GameplayStatics.h"
 
 // Sets default values
 AClassFacade::AClassFacade()
@@ -11,8 +13,8 @@ AClassFacade::AClassFacade()
  	// Set this actor to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
 	PrimaryActorTick.bCanEverTick = true;
 
-	CantidadDrones = 5;
-	CantidadSoldados = 10;
+	CantidadDrones = 1;
+	CantidadSoldados = 5;
 
 }
 
@@ -20,6 +22,8 @@ AClassFacade::AClassFacade()
 void AClassFacade::BeginPlay()
 {
 	Super::BeginPlay();
+
+    Publisher = GetWorld()->SpawnActor<APublisherEnemigos>(FVector::ZeroVector, FRotator::ZeroRotator);
 
 	CrearDrones();
 	CrearSoldados();
@@ -30,6 +34,28 @@ void AClassFacade::BeginPlay()
 void AClassFacade::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
+    
+	APawn* Jugador = UGameplayStatics::GetPlayerPawn(GetWorld(), 0);// Obtener la referencia al jugador
+
+	if (!Jugador) return; // Verificar que el jugador exista
+    FVector PosicionJugador =Jugador->GetActorLocation();
+
+    // RECORRER SOLDADOS
+
+    for (AATSoldado* Soldado : Soldados)
+    {
+        if (Soldado)
+        {
+            float Distancia = FVector::Distance(PosicionJugador,Soldado->GetActorLocation());
+
+            // SI EL JUGADOR ESTA CERCA
+            if (Distancia <= 500.f)
+            {
+                // NOTIFICAR OBSERVER
+                Publisher->Notificar(PosicionJugador);
+            }
+        }
+    }
 
 }
 void AClassFacade::CrearDrones()
@@ -55,7 +81,7 @@ void AClassFacade::CrearDrones()
 }
 void AClassFacade::CrearSoldados()
 {
-    // CREAR ZOMBIES
+	
     for (int32 i = 0; i < CantidadSoldados; i++)  
     {
         FVector Posicion(
@@ -65,17 +91,12 @@ void AClassFacade::CrearSoldados()
         );
 
         AATSoldado* Soldado = GetWorld()->SpawnActor<AATSoldado>(Posicion, FRotator::ZeroRotator);
-        /*
-        ATSoldado* Soldado =
-            GetWorld()->SpawnActor<ATSoldado>(
-                ATSoldado::StaticClass(),
-                Posicion,
-                FRotator::ZeroRotator
-            );*/
 
         if (Soldado)
         {
             Soldados.Add(Soldado);
+
+            Publisher->Suscribir(Soldado); // Suscribir los soldados al Publisher para que puedan recibir alertas
         }
     }
 }

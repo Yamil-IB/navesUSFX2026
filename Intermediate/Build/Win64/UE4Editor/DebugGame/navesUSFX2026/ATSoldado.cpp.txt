@@ -4,4 +4,17 @@ C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ATe
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ClassAmigo.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ClassAmigo.generated.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATerrestre.generated.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\Subscriber.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\Subscriber.generated.h
 C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ATSoldado.generated.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Source\navesUSFX2026\ProyectilSoldado.h
+C:\Users\JHAMYL\Documents\Unreal Projects\navesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\navesUSFX2026\ProyectilSoldado.generated.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\KismetSystemLibrary.generated.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\Sound/DialogueTypes.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DialogueTypes.generated.h
+D:\UnrealE\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
+D:\UnrealE\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h

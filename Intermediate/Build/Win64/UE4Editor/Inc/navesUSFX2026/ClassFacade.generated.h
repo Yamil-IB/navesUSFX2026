@@ -13,10 +13,10 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #endif
 #define NAVESUSFX2026_ClassFacade_generated_h
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_SPARSE_DATA
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_RPC_WRAPPERS
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_RPC_WRAPPERS_NO_PURE_DECLS
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_INCLASS_NO_PURE_DECLS \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_SPARSE_DATA
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_RPC_WRAPPERS
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_RPC_WRAPPERS_NO_PURE_DECLS
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAClassFacade(); \
 	friend struct Z_Construct_UClass_AClassFacade_Statics; \
@@ -25,7 +25,7 @@ public: \
 	DECLARE_SERIALIZER(AClassFacade)
 
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_INCLASS \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_INCLASS \
 private: \
 	static void StaticRegisterNativesAClassFacade(); \
 	friend struct Z_Construct_UClass_AClassFacade_Statics; \
@@ -34,7 +34,7 @@ public: \
 	DECLARE_SERIALIZER(AClassFacade)
 
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_STANDARD_CONSTRUCTORS \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API AClassFacade(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(AClassFacade) \
@@ -47,7 +47,7 @@ private: \
 public:
 
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_ENHANCED_CONSTRUCTORS \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	NO_API AClassFacade(AClassFacade&&); \
@@ -58,28 +58,28 @@ public: \
 	DEFINE_DEFAULT_CONSTRUCTOR_CALL(AClassFacade)
 
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_PRIVATE_PROPERTY_OFFSET
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_11_PROLOG
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_GENERATED_BODY_LEGACY \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_PRIVATE_PROPERTY_OFFSET
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_13_PROLOG
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_PRIVATE_PROPERTY_OFFSET \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_SPARSE_DATA \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_RPC_WRAPPERS \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_INCLASS \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_STANDARD_CONSTRUCTORS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_PRIVATE_PROPERTY_OFFSET \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_SPARSE_DATA \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_RPC_WRAPPERS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_INCLASS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_GENERATED_BODY \
+#define navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_PRIVATE_PROPERTY_OFFSET \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_SPARSE_DATA \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_RPC_WRAPPERS_NO_PURE_DECLS \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_INCLASS_NO_PURE_DECLS \
-	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_14_ENHANCED_CONSTRUCTORS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_PRIVATE_PROPERTY_OFFSET \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_SPARSE_DATA \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_RPC_WRAPPERS_NO_PURE_DECLS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_INCLASS_NO_PURE_DECLS \
+	navesUSFX2026_Source_navesUSFX2026_ClassFacade_h_16_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

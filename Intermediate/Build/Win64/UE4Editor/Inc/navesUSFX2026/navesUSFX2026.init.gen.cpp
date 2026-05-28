@@ -21,8 +21,8 @@ void EmptyLinkFunctionForGeneratedCodenavesUSFX2026_init() {}
 				nullptr,
 				0,
 				PKG_CompiledIn | 0x00000000,
-				0x877FFB3C,
-				0xDDF7F0A1,
+				0x58E18C61,
+				0x24A4A19D,
 				METADATA_PARAMS(nullptr, 0)
 			};
 			UE4CodeGen_Private::ConstructUPackage(ReturnPackage, PackageParams);

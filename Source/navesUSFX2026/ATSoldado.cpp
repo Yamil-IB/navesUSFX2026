@@ -4,6 +4,9 @@
 #include "ATSoldado.h"
 #include "Components/StaticMeshComponent.h"
 #include "UObject/ConstructorHelpers.h"
+#include "ProyectilSoldado.h"
+#include "TimerManager.h"
+#include "Kismet/GameplayStatics.h"
 
 AATSoldado::AATSoldado()
 {
@@ -15,21 +18,20 @@ AATSoldado::AATSoldado()
 		mallaAmigo->SetStaticMesh(MallaAmigoAsset.Object);
 	}
 
-	//SetVelocidad(120.0f);
-
 	TiempoCambioDireccion = 5.0f;
 	TiempoAcumulado = 0.0f;
-
 	DireccionActual = FVector::ZeroVector;
-
 	AlturaSuelo = 100.0f;
+	SetVelocidadMovimientoAmigo(150.0f);
 
-	//  DEFINIR MAPA
-	//LimiteMin = FVector(-1000, -1000, 0);
-	//LimiteMax = FVector(1000, 1000, 0);
+	// DISPARO
+	bPuedeDisparar = true;
+	FireRate = 1.5f;
+	GunOffset = FVector(120, 0, 0);
+	ClaseProyectil = AProyectilSoldado::StaticClass();
 
-	// Ajustes específicos del drone
-	SetVelocidadMovimientoAmigo(250.0f);
+	bJugadorDetectado = false;
+
 }
 
 void AATSoldado::Caminar(float DeltaTime)
@@ -83,4 +85,130 @@ void AATSoldado::Caminar(float DeltaTime)
 	Pos.Z = AlturaSuelo;
 
 	SetActorLocation(Pos);
+}
+
+void AATSoldado::Disparar(float Deltatime)
+{
+	if (!bPuedeDisparar) return;
+
+	APawn* Player =
+		UGameplayStatics::GetPlayerPawn(
+			GetWorld(),
+			0
+		);
+
+	if (!Player) return;
+
+	FVector PosJugador =
+		Player->GetActorLocation();
+
+	FVector PosActual =
+		GetActorLocation();
+
+	// DISTANCIA
+
+	float Distancia =
+		FVector::Dist(
+			PosActual,
+			PosJugador
+		);
+
+	// SOLO DISPARA CERCA
+	if (Distancia > 1200.0f)
+	{
+		return;
+	}
+
+	// DIRECCIÓN
+	FVector Direccion =
+		(PosJugador - PosActual)
+		.GetSafeNormal();
+
+	FRotator Rotacion =
+		Direccion.Rotation();
+
+	// SPAWN
+	FVector SpawnLocation =
+		PosActual +
+		Rotacion.RotateVector(GunOffset);
+
+	UWorld* World = GetWorld();
+
+	if (World)
+	{
+		World->SpawnActor<AProyectilSoldado>(
+			ClaseProyectil,
+			SpawnLocation,
+			Rotacion
+		);
+	}
+	// COOLDOWN
+	bPuedeDisparar = false;
+
+	GetWorld()->GetTimerManager().SetTimer(
+		TimerHandle_Disparo,
+		this,
+		&AATSoldado::ResetDisparo,
+		FireRate
+	);
+}
+void AATSoldado::ResetDisparo()
+{
+	bPuedeDisparar = true;
+}
+// OBSERVER
+void AATSoldado::RecibirAlerta(FVector NuevaPosicionJugador)
+{
+	bPerseguirJugador = true;
+	bJugadorDetectado = true;
+	ObjetivoJugador = PosicionJugador;
+	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Red, TEXT("Jugador detectado"));
+
+	PosicionJugador = NuevaPosicionJugador;
+	GEngine->AddOnScreenDebugMessage(-1,1.f,FColor::Red,TEXT("Persiguiendo jugador")
+	);
+}
+
+void AATSoldado::Tick(float DeltaTime)
+{
+	Super::Tick(DeltaTime);
+	// SI EL JUGADOR FUE DETECTADO
+
+	if (bPerseguirJugador)
+	{
+		// POSICION ACTUAL
+
+		FVector PosicionActual =
+			GetActorLocation();
+
+		// DIRECCION HACIA EL JUGADOR
+
+		FVector Direccion =
+			(PosicionJugador - PosicionActual)
+			.GetSafeNormal();
+
+		// NUEVA POSICION
+
+		PosicionActual +=
+			Direccion *
+			GetVelocidadMovimientoAmigo() * DeltaTime;
+
+		// MOVER SOLDADO
+
+		SetActorLocation(
+			PosicionActual
+		);
+	};
+	/*
+	if (bJugadorDetectado)
+	{
+		// MOVERSE HACIA EL JUGADOR
+		FVector PosicionActual =GetActorLocation();
+		FVector Direccion =(ObjetivoJugador - PosicionActual).GetSafeNormal();
+		PosicionActual += Direccion * 300.f * DeltaTime;
+		SetActorLocation(PosicionActual);
+
+		Disparar(DeltaTime);
+	}
+	*/
 }

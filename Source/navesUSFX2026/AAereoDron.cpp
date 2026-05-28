@@ -17,11 +17,59 @@ AAAereoDron::AAAereoDron()
 	}
 
 	// Ajustes específicos del drone
-	SetVelocidadMovimientoAmigo(250.0f);
+	SetVelocidadMovimientoAmigo(500.0f);
 }
 
 void AAAereoDron::Volar(float DeltaTime)
 {
+	APawn* Player =
+		UGameplayStatics::GetPlayerPawn(GetWorld(), 0);
+
+	if (!Player) return;
+
+	FVector PosActual = GetActorLocation();
+	FVector PosJugador = Player->GetActorLocation();
+
+	// DISTANCIA ACTUAL
+	float Distancia =
+		FVector::Dist(PosActual, PosJugador);
+
+	// DISTANCIA DESEADA
+	float DistanciaIdeal = 400.0f;
+
+	FVector Direccion = FVector::ZeroVector;
+
+	// SI ESTÁ LEJOS ACERCARSE
+	if (Distancia > DistanciaIdeal + 50.0f)
+	{
+		Direccion =
+			(PosJugador - PosActual).GetSafeNormal();
+	}
+
+	// SI ESTÁ MUY CERCA ALEJARSE
+	else if (Distancia < DistanciaIdeal - 50.0f)
+	{
+		Direccion =
+			(PosActual - PosJugador).GetSafeNormal();
+	}
+
+	// MOVIMIENTO
+	PosActual +=
+		Direccion *
+		GetVelocidadMovimientoAmigo() *
+		DeltaTime;
+
+	// ALTURA CONSTANTE
+	float AlturaBase = 300.0f;
+
+	PosActual.Z =
+		AlturaBase +
+		FMath::Sin(GetWorld()->TimeSeconds * 2.0f)
+		* 50.0f;
+
+	SetActorLocation(PosActual);
+	// sobre el jugador
+	/*
 	APawn* Player = UGameplayStatics::GetPlayerPawn(GetWorld(), 0);
 
 	if (!Player) return;
@@ -40,4 +88,5 @@ void AAAereoDron::Volar(float DeltaTime)
 	PosActual.Z = AlturaBase + FMath::Sin(GetWorld()->TimeSeconds) * 50.0f;
 
 	SetActorLocation(PosActual);
+	*/
 }

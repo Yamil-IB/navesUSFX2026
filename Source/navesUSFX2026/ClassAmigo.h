@@ -18,8 +18,8 @@ public:
 	UStaticMeshComponent* mallaAmigo;
 
 private:
-	FVector WorldLimitesMin = FVector(-1000, -1000, 0);
-	FVector WorldLimitesMax = FVector(1000, 1000, 500);
+	FVector WorldLimitesMin = FVector(-1500, -1500, 0);
+	FVector WorldLimitesMax = FVector(1500, 1500, 500);
 	float VelocidadMovimientoAmigo;
 
 public:
@@ -35,6 +35,7 @@ public:
 
 	virtual void Volar(float DeltaTime); // metodo Polimorfico
 	virtual void Caminar(float DeltaTime); // metodo Polimorfico
+	virtual void Disparar(float DeltaTime); // metodo Polimorfico
 
 protected:
 	// Called when the game starts or when spawned

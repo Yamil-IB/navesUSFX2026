@@ -15,6 +15,9 @@ AClassMuro::AClassMuro()
 void AClassMuro::BeginPlay()
 {
 	Super::BeginPlay();
+
+	Movimiento(0.0f);
+	Duracion(0.0f);
 	
 }
 
@@ -22,6 +25,14 @@ void AClassMuro::BeginPlay()
 void AClassMuro::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
+
+}
+void AClassMuro::Movimiento(float DeltaTime)
+{
+
+}
+void AClassMuro::Duracion(float DeltaTime)
+{
 
 }
 

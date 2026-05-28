@@ -8,6 +8,8 @@
 
 class AAAereoDron;
 class AATSoldado; 
+class APublisherEnemigos;
+
 UCLASS()
 class NAVESUSFX2026_API AClassFacade : public AActor
 {
@@ -27,9 +29,14 @@ private:
 	TArray< AAAereoDron* > Drones;
 	TArray< AATSoldado* > Soldados;
 
+
+public:
+	APublisherEnemigos* Publisher; // Referencia al Publisher para que los soldados puedan suscribirse
+
 protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
+	//Publisher = GetWorld()->SpawnActor<APublisherEnemigos>(FVector::ZeroVector, FRotator::ZeroRotator); // Crear el Publisher en el mundo
 
 public:	
 	// Called every frame
